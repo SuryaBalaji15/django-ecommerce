@@ -28,9 +28,10 @@ urlpatterns = [
     path('about/', include('about.urls')),
     path('shop/', include('shop.urls')),
     path('cart/', include('cart.urls')),
-    path('ckeditor/', include('ckeditor_uploader.urls')),
-    path('account/', include('account.urls')),
+    # Removed CKEditor URL
+    path('', include('UserProfile.urls')),
 ]
 
 urlpatterns += staticfiles_urlpatterns()
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+
